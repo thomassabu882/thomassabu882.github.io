@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="THOMAS SABU — B.Tech graduate and aspiring professional.">
+  <title>THOMAS SABU | Portfolio</title>
+  <style>
+    :root{--ink:#172033;--muted:#64748b;--blue:#2563eb;--pale:#eff6ff;--line:#e2e8f0;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#f8fafc;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:850;letter-spacing:.08em}.brand span{color:var(--blue)}
+    .links{display:flex;gap:24px;color:#475569;font-size:.92rem}.links a:hover{color:var(--blue)}
+    .hero{padding:94px 0 82px;background:radial-gradient(circle at 80% 15%,#dbeafe 0,transparent 30%),linear-gradient(135deg,#fff,#f1f5f9)}
+    .hero-grid{display:grid;grid-template-columns:1.5fr .8fr;align-items:center;gap:50px}
+    .eyebrow{display:inline-block;background:var(--pale);color:#1d4ed8;padding:7px 13px;border-radius:99px;font-weight:700;font-size:.8rem;letter-spacing:.04em}
+    h1{font-size:clamp(2.7rem,7vw,5rem);line-height:1.04;letter-spacing:-.055em;margin:22px 0 14px}
+    h1 span{color:var(--blue)}.lead{font-size:1.18rem;color:#475569;max-width:620px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:700;border:1px solid var(--blue);background:var(--blue);color:white}
+    .btn.secondary{background:white;color:var(--ink);border-color:var(--line)}
+    .profile-card{background:white;border:1px solid var(--line);padding:28px;border-radius:22px;box-shadow:0 18px 50px rgba(15,23,42,.08)}
+    .avatar{width:100%;aspect-ratio:1.15;border-radius:16px;background:linear-gradient(145deg,#dbeafe,#bfdbfe);display:grid;place-items:center;color:#1e40af;font-size:4rem;font-weight:850;letter-spacing:-.08em}
+    .profile-card h2{font-size:1.15rem;margin:18px 0 2px}.profile-card p{color:var(--muted);margin:0}
+    section{padding:76px 0}.section-kicker{color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h2.section-title{font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-.04em;line-height:1.15;margin:8px 0 14px}
+    .intro{max-width:700px;color:#526075}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .card{background:white;border:1px solid var(--line);border-radius:16px;padding:23px}
+    .card h3{margin:0 0 8px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .taglist{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.tag{padding:8px 13px;background:white;border:1px solid var(--line);border-radius:9px;color:#334155;font-size:.9rem}
+    .project{min-height:170px}.project .number{color:var(--blue);font-weight:850;font-size:.8rem;letter-spacing:.1em}
+    .contact{background:#111c32;color:white}.contact .intro{color:#cbd5e1}.contact-box{margin-top:28px;padding:26px;border:1px solid #334155;border-radius:16px;background:#17243c;max-width:650px}
+    .contact-box p{margin:5px 0;color:#cbd5e1}.contact-box a{color:#bfdbfe}
+    footer{padding:22px 0;color:#94a3b8;background:#0b1425;font-size:.86rem}
+    @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.profile-card{max-width:360px}.cards{grid-template-columns:1fr}.links{gap:12px;font-size:.82rem}.links a:nth-child(2){display:none}nav{height:64px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">THOMAS<span>.</span></a>
+  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">B.TECH GRADUATE · FRESHER</span>
+      <h1>Hi, I'm<br><span>THOMAS SABU.</span></h1>
+      <p class="lead">An enthusiastic B.Tech graduate eager to begin my professional journey, apply my knowledge, and contribute to meaningful projects while continuing to learn and grow.</p>
+      <div class="actions"><a class="btn" href="#contact">Get in touch</a><a class="btn secondary" href="#about">Explore my profile</a></div>
+    </div>
+    <aside class="profile-card">
+      <div class="avatar" aria-label="Initials TS">TS</div>
+      <h2>THOMAS SABU</h2><p>B.Tech Graduate · Entry-level candidate</p>
+    </aside>
+  </div></section>
+  <section id="about"><div class="wrap">
+    <span class="section-kicker">A little about me</span><h2 class="section-title">Motivated to learn.<br>Ready to contribute.</h2>
+    <p class="intro">I am a B.Tech graduate at the beginning of my career. I am looking for an opportunity where I can strengthen my technical abilities, work with a collaborative team, and turn what I have learned into practical results. I value curiosity, responsibility, and continuous improvement.</p>
+    <div class="cards">
+      <article class="card"><h3>Education</h3><p>Bachelor of Technology (B.Tech)<br><strong>[College / University]</strong><br>[Graduation year]</p></article>
+      <article class="card"><h3>Career objective</h3><p>To start my career in a role where I can apply my academic foundation, learn from experienced professionals, and add value to the team.</p></article>
+      <article class="card"><h3>Experience</h3><p>Fresher. Add internships, industrial visits, volunteering, or training here if applicable.</p></article>
+    </div>
+  </div></section>
+  <section id="skills" style="background:#f1f5f9"><div class="wrap">
+    <span class="section-kicker">What I bring</span><h2 class="section-title">Skills & strengths</h2>
+    <p class="intro">Replace these examples with the skills you have studied or practised. Keep only the ones you can confidently discuss in an interview.</p>
+    <div class="taglist"><span class="tag">[Technical skill 1]</span><span class="tag">[Technical skill 2]</span><span class="tag">[Software / Tools]</span><span class="tag">Problem solving</span><span class="tag">Teamwork</span><span class="tag">Communication</span><span class="tag">Adaptability</span><span class="tag">Willingness to learn</span></div>
+  </div></section>
+  <section id="projects"><div class="wrap">
+    <span class="section-kicker">Selected work</span><h2 class="section-title">Projects</h2>
+    <p class="intro">Showcase your final-year project and any other academic or personal work. Add a short explanation of the problem, your contribution, and the tools used.</p>
+    <div class="cards">
+      <article class="card project"><span class="number">PROJECT 01</span><h3>[Final-year project title]</h3><p>[Briefly explain what it does, your role, and the technologies or methods used.]</p></article>
+      <article class="card project"><span class="number">PROJECT 02</span><h3>[Project title]</h3><p>[Add a second academic or personal project, or remove this card if not needed.]</p></article>
+      <article class="card project"><span class="number">PROJECT 03</span><h3>[Project title]</h3><p>[Mention the outcome or what you learned from this project.]</p></article>
+    </div>
+  </div></section>
+  <section class="contact" id="contact"><div class="wrap">
+    <span class="section-kicker">Let's connect</span><h2 class="section-title">Have an opportunity in mind?</h2>
+    <p class="intro">I would be glad to connect and discuss suitable entry-level opportunities.</p>
+    <div class="contact-box"><p><strong>Email:</strong> <a href="mailto:your.email@example.com">[Add your email address]</a></p><p><strong>Phone:</strong> [Add your phone number]</p><p><strong>LinkedIn:</strong> [Add your LinkedIn profile URL]</p><p><strong>Location:</strong> [City, State]</p></div>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> THOMAS SABU. Built to share my professional journey.</div></footer>
+</body></html>
